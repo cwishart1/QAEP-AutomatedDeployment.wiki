@@ -1,0 +1,5 @@
+- ADK can build, create, customize, test and deploy windows
+- Windows ICD- imaging and config designer
+- Provisioning package- apply config to windows image or running machine  
+- Can be run from cmd for automation
+- Walkthrough of windows deployment service- https://www.youtube.com/watch?v=ARDjb2UV3Nw
